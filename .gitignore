@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Data and generated artifacts
+data_root/
+datasets/
+DataSets/
+*.pkl
+*.nii
+*.nii.gz
+
+# Training outputs
+experiments/
+logs/
+Quantitative_Results/
+features/
+runs/
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# Local scratch
+tmp/
+*.zip
